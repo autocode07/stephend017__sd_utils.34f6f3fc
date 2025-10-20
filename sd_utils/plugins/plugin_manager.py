@@ -60,16 +60,6 @@ class PluginManager:
         """
 
         to_run = None
-        for plugin_name, wrapper in self._plugins.items():
-            if name == plugin_name:
-                to_run = wrapper
-            try:
-                wrapper.plugin.on_search(
-                    self.get_on_search_params(name, **on_search_params)
-                )
-            except NotImplementedError:
-                # just skip if its not implemented
-                pass
 
         if to_run is None:
             raise ValueError(f"Unable to find plugin with name [{name}]")
