@@ -71,9 +71,6 @@ class PluginManager:
                 # just skip if its not implemented
                 pass
 
-        if to_run is None:
-            raise ValueError(f"Unable to find plugin with name [{name}]")
-
         return to_run.plugin.on_find(
             self.get_on_find_params(name, **on_find_params)
         )
