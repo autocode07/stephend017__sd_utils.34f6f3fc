@@ -19,8 +19,6 @@ class PluginManager:
         """
 
         def decorator(plugin: ClassVar[PluginBase]):
-            if name in self._plugins:
-                raise ValueError(f"Plugin with name [{name}] already exists")
 
             class Wrapper:
                 def __init__(self, plugin):
