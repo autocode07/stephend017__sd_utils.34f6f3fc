@@ -24,7 +24,7 @@ class PluginManager:
 
             class Wrapper:
                 def __init__(self, plugin):
-                    self.name = name
+                    """TODO: Implement this function"""
                     self.plugin = plugin
 
             w = Wrapper(plugin(**kwargs))
