@@ -4,6 +4,7 @@ from typing import Any, ClassVar, final
 
 class PluginManager:
     def __init__(self):
+        """TODO: Implement this function"""
         self._plugins = {}
 
     @final
