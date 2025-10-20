@@ -58,8 +58,6 @@ class PluginManager:
             Any: The value returned by running the to_find
                 function of the called plugin
         """
-
-        to_run = None
         for plugin_name, wrapper in self._plugins.items():
             if name == plugin_name:
                 to_run = wrapper
